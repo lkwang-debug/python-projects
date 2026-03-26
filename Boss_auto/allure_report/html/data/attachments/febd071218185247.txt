@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 导入2000条数据，导入成功是否自动化： NO

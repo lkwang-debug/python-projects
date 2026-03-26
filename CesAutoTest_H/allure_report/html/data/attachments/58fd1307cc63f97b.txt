@@ -1,0 +1,20 @@
+INFO     root:test_api_all.py:83 预约会议，预约时间为空是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 预约会议，预约时间为空**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json', 'Key-Code': '62f0321ead5236585bd885ea6a223c5ac759b32de24ef791732ecdd1ad048fb4560b7190000376090cbe02ab70304e38631b42be84ca6bd966d874625bed274e472034ec3faeddc870ad7fd4ee33c107'},
+请求接口https://meetingapi.haoshitong.com/companies/rooms
+INFO     root:test_api_all.py:205 请求参数:
+{
+  "roomName": "Test-预约000",
+  "verifyMode": 3,
+  "enableChairPwd": 0,
+  "roomType": 1,
+  "proServicesId": 35,
+  "hopeStartTime": "",
+  "hopeEndTime": "",
+"settingTemplateInfo":{"code":"custom","id":4,"name":"自定义","params":[{"attrCode":"reserve_presenter_video","value":"true"},{"attrCode":"open_user_av_requires_request","value":"false"}],"roles":[{"code":"mentee","permissions":[{"functionCode":"operate_public_chat"},{"functionCode":"operate_private_chat"},{"functionCode":"file_share"},{"functionCode":"auto_broadcast_own_audio"},{"functionCode":"broadcast_own_audio"},{"functionCode":"auto_broadcast_own_video"},{"functionCode":"broadcast_own_video"}]}]}
+},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "POST /companies/rooms HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"code":"0024","message":"预约开始时间和结束时间为空"}

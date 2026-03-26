@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 开发者client列表是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 开发者client列表**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer d549dbcc-2165-43b4-b27f-9f4210e30168'},请求接口https://bss-api.haoshitong.com/api/developer/clients?page=1&size=10
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/developer/clients?page=1&size=10 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"data":[{"id":2505341,"createTime":"2025-01-14 14:41:02","clientId":"c813ee8c-1ce4-409c-9413-e0006e0f776f","secret":"601aaf44-e636-4e06-b624-a1dfcb3cda44","clientName":"py自动化应用","status":true},{"id":2505342,"createTime":"2025-01-14 15:14:23","clientId":"5c064f3b-8d3c-4606-bf32-71b84eb41401","secret":"20d9c974-08dc-4b0b-ade8-0a64f8d332e0","clientName":"py自动化应用","status":true},{"id":2505343,"createTime":"2025-01-14 15:48:01","clientId":"04836fb1-f4aa-4b05-9ed9-0e1b408f9959","secret":"5ceed0ce-6123-4901-b5b7-2bfa17e2cbe3","clientName":"py自动化应用","status":true},{"id":2505344,"createTime":"2025-01-14 16:43:11","clientId":"35c60853-d293-4dfb-8cb1-fb4a3e4b8a5f","secret":"de45ac39-ee37-417d-be2a-db1f84dc1626","clientName":"py自动化应用","status":true},{"id":2505345,"createTime":"2025-02-21 10:50:35","clientId":"8d9c0718-2dfa-4026-b790-6364a583a7d1","secret":"e41fa2fb-4d0d-4023-956f-6e8b9f47d389","clientName":"py自动化应用","status":true}],"count":5},"resMessage":"success","resCode":0}

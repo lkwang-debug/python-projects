@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 用户id为空是否自动化： NO

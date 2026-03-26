@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 邮箱密码登录，获取token是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 邮箱密码登录，获取token**********
+INFO     root:test_api_all.py:216 请求方法POST，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'Basic aDUtY2xpZW50OjczNzlkYjFhLWUxNzMtNGM4ZS04OTVkLTNiNGMzOTMzOWU1OA=='},请求接口https://oauth.haoshitong.com/oauth2/token
+INFO     root:test_api_all.py:217 请求参数:
+{"grant_type":"password_encrypt","username":"auto@hst.com","password":"e10adc3949ba59abbe56e057f20f883e"},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): oauth.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://oauth.haoshitong.com:443 "POST /oauth2/token HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"scope":"","access_token":"b6493f26-4a92-4d71-816f-c4256ebc13f7","token_type":"bearer","expires_in":86396,"refresh_token":"4fcb7f0f-09d4-4c6e-9bf1-50b66a96e4a9"}

@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 获取终端信息是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 获取终端信息**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer c49f709a-6e0b-4431-9d79-2d79e6965d58'},请求接口https://bss-api.haoshitong.com/api/v1/terminal/75/details
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/v1/terminal/75/details HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"id":75,"name":"888X6视频会议终端11","serialNumber":"65W62B-211HE0179-000035","terminalNumber":"83306339","type":12,"status":1,"online":0,"companyId":54667,"companyName":null,"departmentId":554167,"departmentName":"nxs2_1","userId":2843649,"additionService":null,"additionItem":null,"apiServiceId":78967,"enableDualDisp":null,"logLevel":10,"createTime":"2021-06-21T10:31:49","expireTime":"2028-06-21T10:37:54","softwareVersion":"5.34.1.999","firmwareVersion":"1.0.1.6","attributes":[],"statusDisplay":"激活"},"resMessage":"success","resCode":0}

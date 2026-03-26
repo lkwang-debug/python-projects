@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 jsonvalue为非json格式字符串，修改失败是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 jsonvalue为非json格式字符串，修改失败**********
+INFO     root:test_api_all.py:204 请求方法PUT，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer 00ec2d0a-25ca-48ba-b65d-caf96b538cfa'},
+请求接口https://interface.haoshitong.com/security/meeting/data/653
+INFO     root:test_api_all.py:205 请求参数:
+{"type":0,"roomId":"317823","jsonValue":"test001"},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): interface.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://interface.haoshitong.com:443 "PUT /security/meeting/data/653 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"resCode":10015,"resMessage":"common.illegal.json.format","result":null}

@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 注册批量用户，数量不输入，不能成功注册是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 注册批量用户，数量不输入，不能成功注册**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json', 'Key-Code': '62f0321ead5236585bd885ea6a223c5ac759b32de24ef791732ecdd1ad048fb4560b7190000376090cbe02ab70304e38d2018a4c0ba5c034da25f5d6292d6e9f01d3bccb43e18bdfcfc7f4ba531c0c9c'},
+请求接口https://meetingapi.haoshitong.com/companies/users/batches/prefix
+INFO     root:test_api_all.py:205 请求参数:
+{"prefix":"324fggre4454","password":"1333","num":"","passwordType":"0","nickName":"325353","depId":"550509"},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "POST /companies/users/batches/prefix HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"code":"0011","message":"数字必须是1-100"}

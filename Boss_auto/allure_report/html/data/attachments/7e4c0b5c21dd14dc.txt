@@ -1,0 +1,1 @@
+{"result":{"data":[{"name":"meete@hst.com","displayName":"参会人-勿动","depName":"auto_py勿动","userRight":0,"departmentId":556047,"userId":3054939,"seatNum":1000},{"name":"admin@hst.com","displayName":"授权信息-勿动","depName":"授权部门-勿动","userRight":0,"departmentId":557091,"userId":3054941,"seatNum":1000}],"count":2},"resMessage":"success","resCode":0}

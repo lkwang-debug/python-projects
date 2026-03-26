@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 查询会议授权的参会人信息，查询成功是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 查询会议授权的参会人信息，查询成功**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 1722e926-3454-45d1-8257-0d4060bd6632'},请求接口https://bss-api.haoshitong.com/api/meetings/335239/authorizations?id=335239&userRight=0&page=1&size=10
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/meetings/335239/authorizations?id=335239&userRight=0&page=1&size=10 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"data":[{"name":"meete@hst.com","displayName":"参会人-勿动","depName":"auto_py勿动","userRight":0,"departmentId":556047,"userId":3054939,"seatNum":1000},{"name":"admin@hst.com","displayName":"授权信息-勿动","depName":"授权部门-勿动","userRight":0,"departmentId":557091,"userId":3054941,"seatNum":1000}],"count":2},"resMessage":"success","resCode":0}

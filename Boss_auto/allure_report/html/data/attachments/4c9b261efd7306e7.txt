@@ -1,0 +1,1 @@
+{"result":{"url":"https://mc.haoshitong.com/meetingcontrol/index.html?aa=kkCZ+BK2tCIEQd3+RyVpNMvBFBtoS0GEOOkzTeqahvP0t8uZYws67S4BWHdCUqS7hLRD2+4dbwK0WwKODMdGIgUWa7p0ViJoCVdqdTbwNq7Teu5uHbyTmnMhXjibD+05cTOhPdQnAkeRFCDC/zdzs4uiEbTtXhbL5NF9PBS/s7+7uoFcMiYDqO/cLZUMjSDtih2uxQZEiyo/EqtyOSsMrGsQ/c8gbVZ67n7xefObIxLE1U4Y0oc82c9X69MDUdTO"},"resMessage":"success","resCode":0}

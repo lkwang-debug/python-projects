@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 企业会议信息查询是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 企业会议信息查询**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 1722e926-3454-45d1-8257-0d4060bd6632'},请求接口https://bss-api.haoshitong.com/api/meetings
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/meetings HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"data":[{"roomId":1101298,"roomName":"py匿名用户号可加入","status":"1","inviteCode":"881171929","inviteStatus":true,"showMeetingControl":true},{"roomId":1101297,"roomName":"py参会人账号可加入","status":"1","inviteCode":"696711060","inviteStatus":true,"showMeetingControl":true},{"roomId":1101296,"roomName":"py管理员未进入会议室不允许其他参会人加入会议","status":"1","inviteCode":"915282172","inviteStatus":true,"showMeetingControl":true},{"roomId":1101295,"roomName":"py启用管理员密码","status":"1","inviteCode":"551026030","inviteStatus":true,"showMeetingControl":true},{"roomId":1101294,"roomName":"py不启用管理员密码","status":"1","inviteCode":"364749907","inviteStatus":true,"showMeetingControl":true},{"roomId":1101293,"roomName":"py启用会议密码","status":"1","inviteCode":"246772490","inviteStatus":true,"showMeetingControl":true},{"roomId":1101292,"roomName":"py不启用会议密码","status":"1","inviteCode":"387304564","inviteStatus":true,"showMeetingControl":true},{"roomId":1101291,"roomName":"py123","status":"1","inviteCode":"388166918","inviteStatus":true,"showMeetingControl":true},{"roomId":1101230,"roomName":"py不启用会议密码","status":"1","inviteCode":"692642608","inviteStatus":true,"showMeetingControl":true},{"roomId":1014997,"roomName":"py123","status":"1","inviteCode":"184802049","inviteStatus":true,"showMeetingControl":true}],"count":174},"resMessage":"success","resCode":0}

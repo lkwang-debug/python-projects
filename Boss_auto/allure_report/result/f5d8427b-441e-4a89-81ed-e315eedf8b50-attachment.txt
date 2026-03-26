@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 导出授权未入会用户，导出成功是否自动化： NO

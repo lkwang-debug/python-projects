@@ -1,0 +1,15 @@
+INFO     root:test_api_all.py:83 删除会议数据，删除成功是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 删除会议数据，删除成功**********
+INFO     root:test_api_all.py:216 请求方法DELETE，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 00ec2d0a-25ca-48ba-b65d-caf96b538cfa'},请求接口https://interface.haoshitong.com/security/meeting/data/653
+INFO     root:test_api_all.py:217 请求参数:
+None,
+请求文件None
+INFO     root:test_api_all.py:225 请求方法 DELETE，
+请求头 {'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 00ec2d0a-25ca-48ba-b65d-caf96b538cfa'},
+请求接口 https://interface.haoshitong.com/security/meeting/data/653
+INFO     root:test_api_all.py:226 请求参数 None,
+请求文件 None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): interface.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://interface.haoshitong.com:443 "DELETE /security/meeting/data/653 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:230 返回:
+ {"resCode":1,"resMessage":"success","result":null}

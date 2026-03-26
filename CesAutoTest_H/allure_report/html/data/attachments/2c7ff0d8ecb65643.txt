@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 不输入父部门ID，批量新增部门是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 不输入父部门ID，批量新增部门**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json', 'Key-Code': '62f0321ead5236585bd885ea6a223c5ac759b32de24ef791732ecdd1ad048fb4560b7190000376090cbe02ab70304e388131615f64590d587b5c5cad79d2261f6ba66c59f63f979dabb61734323d4ddd'},
+请求接口https://meetingapi.haoshitong.com/companies/departments/batches
+INFO     root:test_api_all.py:205 请求参数:
+{"depNames":["没有父ID批量新增的部门yyd","没有父ID批量kuykuy","没有父ID批量kuykuy"],"parentDepId":""},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "POST /companies/departments/batches HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"code":"0000","message":"SUCCESS"}

@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 删除部门，keyCode错误，返回失败是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 删除部门，keyCode错误，返回失败**********
+INFO     root:test_api_all.py:204 请求方法DELETE，
+请求头{'content-type': 'application/json', 'Key-Code': 'a0627b08e6adb8d9df67562e003ebcb9fd733e211ab63a6dd89ea0fb732c8c4618cb521d8f59ce6158dd68f4bede016359f991420ffe1ece7b0a21220ff0b44d445'},
+请求接口https://meetingapi.haoshitong.com/companies/departments/550861?isCascad=0
+INFO     root:test_api_all.py:205 请求参数:
+{},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "DELETE /companies/departments/550861?isCascad=0 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"code":"0022","message":"密钥错误"}

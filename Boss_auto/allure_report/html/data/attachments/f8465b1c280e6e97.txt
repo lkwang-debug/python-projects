@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 会控地址查询，信息返回正确是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 会控地址查询，信息返回正确**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 8f387506-66d0-4ffc-b6fb-7eb2a3c0454f'},请求接口https://bss-api.haoshitong.com/api/meeting/948291/control
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/meeting/948291/control HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"url":"https://mc.haoshitong.com/meetingcontrol/index.html?aa=kkCZ+BK2tCIEQd3+RyVpNMvBFBtoS0GEOOkzTeqahvP0t8uZYws67S4BWHdCUqS7hLRD2+4dbwK0WwKODMdGIgUWa7p0ViJoCVdqdTbwNq7Teu5uHbyTmnMhXjibD+05cTOhPdQnAkeRFCDC/zdzs4uiEbTtXhbL5NF9PBS/s7+7uoFcMiYDqO/cLZUMjSDtih2uxQZEiyo/EqtyOSsMrGsQ/c8gbVZ67n7xefObIxLE1U4Y0oc82c9X69MDUdTO"},"resMessage":"success","resCode":0}

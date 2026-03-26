@@ -1,0 +1,15 @@
+INFO     root:test_api_all.py:83 获取验证图片，获取id是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 获取验证图片，获取id**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded'},请求接口https://bss-api.haoshitong.com/open/image/verification?data=testtestpy22@hst.com&type=rebind
+INFO     root:test_api_all.py:217 请求参数:
+None,
+请求文件None
+INFO     root:test_api_all.py:225 请求方法 GET，
+请求头 {'content-type': 'application/x-www-form-urlencoded'},
+请求接口 https://bss-api.haoshitong.com/open/image/verification?data=testtestpy22@hst.com&type=rebind
+INFO     root:test_api_all.py:226 请求参数 None,
+请求文件 None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /open/image/verification?data=testtestpy22@hst.com&type=rebind HTTP/1.1" 200 None
+INFO     root:test_api_all.py:230 返回:
+ {"resCode":20003,"resMessage":"User information already exists"}

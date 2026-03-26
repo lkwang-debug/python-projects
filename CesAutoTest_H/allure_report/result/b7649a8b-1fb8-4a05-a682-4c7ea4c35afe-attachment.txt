@@ -1,0 +1,1 @@
+Failed : HTTPSConnectionPool(host='meetingapi.haoshitong.com', port=443): Max retries exceeded with url: /companies/users/1415265 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x00000279BBE8D750>, 'Connection to meetingapi.haoshitong.com timed out. (connect timeout=None)'))

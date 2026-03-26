@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 会议日程是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 会议日程**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 8f387506-66d0-4ffc-b6fb-7eb2a3c0454f'},请求接口https://bss-api.haoshitong.com/api/meetings/schedules
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/meetings/schedules HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":{"data":[{"roomId":1017461,"roomName":"py会议日程","deptId":556047,"depName":"auto_py勿动","creatorId":2866251,"creatorDisplayName":"test334","companyId":55429,"maxUserCount":30,"hopeStartTime":"2024-02-01 15:01:21","hopeEndTime":"2024-04-01 15:01:24"}],"count":1,"totalUserCount":30},"resMessage":"success","resCode":0}

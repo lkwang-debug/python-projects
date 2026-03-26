@@ -1,0 +1,15 @@
+INFO     root:test_api_all.py:83 客户信息返回正确是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 客户信息返回正确**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 333ae634-e3c5-475a-a455-4c1a9348c115'},请求接口https://bss-api.haoshitong.com/api/users/info
+INFO     root:test_api_all.py:217 请求参数:
+None,
+请求文件None
+INFO     root:test_api_all.py:225 请求方法 GET，
+请求头 {'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 333ae634-e3c5-475a-a455-4c1a9348c115'},
+请求接口 https://bss-api.haoshitong.com/api/users/info
+INFO     root:test_api_all.py:226 请求参数 None,
+请求文件 None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/users/info HTTP/1.1" 200 None
+INFO     root:test_api_all.py:230 返回:
+ {"result":{"userId":2843779,"userName":"test接口测试","userLevel":2,"companyId":54893,"departmentId":554497,"userStatus":"NORMAL","companyStatus":"NORMAL","customerType":"PERSONAL","companyName":"个人注册勿动","liveRecordMode":0,"enabled":true,"notNormal":false,"normal":true,"accountNonLocked":true,"credentialsNonExpired":true,"accountNonExpired":true},"resMessage":"success","resCode":0}

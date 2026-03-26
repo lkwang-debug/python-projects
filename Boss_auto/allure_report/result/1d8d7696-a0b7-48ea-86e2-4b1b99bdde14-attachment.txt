@@ -1,0 +1,23 @@
+INFO     root:test_api_all.py:83 修改录制配置为开启录制是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 修改录制配置为开启录制**********
+INFO     root:test_api_all.py:204 请求方法PUT，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer 8f387506-66d0-4ffc-b6fb-7eb2a3c0454f'},
+请求接口https://bss-api.haoshitong.com/api/meeting/record/config
+INFO     root:test_api_all.py:205 请求参数:
+{
+ "autoRecord": 1,
+ "start": "2021-11-08 10:00:00",
+ "end": "2022-11-08 10:00:00",
+ "resolution": "1920*1080",
+  "recordMode": 1,
+  "videoMode": 1,
+   "dataMode": 1,
+  "sliceTime": 10,
+  "autoCloseTime": 10,
+  "width": 1920,
+  "high": 1080
+},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "PUT /api/meeting/record/config HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"resCode":0,"resMessage":"success"}

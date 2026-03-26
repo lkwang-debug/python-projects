@@ -1,0 +1,15 @@
+INFO     root:test_api_all.py:83 验证短信验证码是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 验证短信验证码**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 15e1227e-95a2-414a-88ad-a7a44bf5a76f'},请求接口https://bss-api.haoshitong.com/open/verification/提取${ID}参数失败,失败原因：'result'?code=提取${code}参数失败,失败原因：invalid syntax (<string>, line 1)
+INFO     root:test_api_all.py:217 请求参数:
+None,
+请求文件None
+INFO     root:test_api_all.py:225 请求方法 GET，
+请求头 {'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 15e1227e-95a2-414a-88ad-a7a44bf5a76f'},
+请求接口 https://bss-api.haoshitong.com/open/verification/提取${ID}参数失败,失败原因：'result'?code=提取${code}参数失败,失败原因：invalid syntax (<string>, line 1)
+INFO     root:test_api_all.py:226 请求参数 None,
+请求文件 None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /open/verification/%E6%8F%90%E5%8F%96$%7BID%7D%E5%8F%82%E6%95%B0%E5%A4%B1%E8%B4%A5,%E5%A4%B1%E8%B4%A5%E5%8E%9F%E5%9B%A0%EF%BC%9A'result'?code=%E6%8F%90%E5%8F%96$%7Bcode%7D%E5%8F%82%E6%95%B0%E5%A4%B1%E8%B4%A5,%E5%A4%B1%E8%B4%A5%E5%8E%9F%E5%9B%A0%EF%BC%9Ainvalid%20syntax%20(%3Cstring%3E,%20line%201) HTTP/1.1" 200 None
+INFO     root:test_api_all.py:230 返回:
+ {"resCode":19001,"resMessage":"Verification code does not exist or has expired"}

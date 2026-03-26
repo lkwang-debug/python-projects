@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 keycode过期新增部门是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 keycode过期新增部门**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json', 'Key-Code': '9d4c2f7a7c0d7f0754e03578f578b29c33a07e620939b7bdf4e983c5f9ce2b4e560b7190000376090cbe02ab70304e38a0dbad04c05d42b4d64494fd4915486fe421d1f1d441816b5922bcbf35b20ddc'},
+请求接口https://meetingapi.haoshitong.com/companies/departments
+INFO     root:test_api_all.py:205 请求参数:
+{"depName":"15hhhhhhtrhtrhtr6","parentDepId":"550857"},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "POST /companies/departments HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"code":"0022","message":"密钥错误"}

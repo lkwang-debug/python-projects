@@ -1,0 +1,17 @@
+INFO     root:test_api_all.py:83 查询周例会议是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 查询周例会议**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json', 'Key-Code': '62f0321ead5236585bd885ea6a223c5ac759b32de24ef791732ecdd1ad048fb4560b7190000376090cbe02ab70304e38631b42be84ca6bd966d874625bed274e472034ec3faeddc870ad7fd4ee33c107'},
+请求接口https://meetingapi.haoshitong.com/companies/rooms/list
+INFO     root:test_api_all.py:205 请求参数:
+{
+  "roomName": "",
+  "hopeStartTime": "",
+  "hopeEndTime":"",
+  "departmentName": "",
+  "roomType":2
+},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): meetingapi.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://meetingapi.haoshitong.com:443 "POST /companies/rooms/list HTTP/1.1" 200 1196
+INFO     root:test_api_all.py:210 返回{"code":"0000","message":"SUCCESS","result":[{"curUserCount":0,"hopeEndTime":"2022-07-15 14:00:27.0","hopeStartTime":"2022-06-15 14:00:27.0","maxUserCount":30,"roomId":915887,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"},{"curUserCount":0,"hopeEndTime":"2022-07-15 13:51:22.0","hopeStartTime":"2022-06-15 13:51:22.0","maxUserCount":30,"roomId":915881,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"},{"curUserCount":0,"hopeEndTime":"2022-07-15 13:48:14.0","hopeStartTime":"2022-06-15 13:48:14.0","maxUserCount":30,"roomId":915873,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"},{"curUserCount":0,"hopeEndTime":"2022-07-15 13:43:27.0","hopeStartTime":"2022-06-15 13:43:27.0","maxUserCount":30,"roomId":915867,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"},{"curUserCount":0,"hopeEndTime":"2025-02-10 15:59:10.0","hopeStartTime":"2025-02-10 15:59:10.0","maxUserCount":1000,"roomId":1101407,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"},{"curUserCount":0,"hopeEndTime":"2025-03-10 15:59:02.0","hopeStartTime":"2025-02-10 15:59:02.0","maxUserCount":30,"roomId":1101406,"roomName":"Test-周例000","roomType":"2","verifyMode":"3"}]}

@@ -1,0 +1,1 @@
+{"result":{"data":[{"roomId":1017461,"roomName":"py会议日程","deptId":556047,"depName":"auto_py勿动","creatorId":2866251,"creatorDisplayName":"test334","companyId":55429,"maxUserCount":30,"hopeStartTime":"2024-02-01 15:01:21","hopeEndTime":"2024-04-01 15:01:24"}],"count":1,"totalUserCount":30},"resMessage":"success","resCode":0}

@@ -1,0 +1,1 @@
+{"result":{"data":[{"id":7521588,"userName":"13561474294","displayName":"test区号为空","mobile":"13561474294","departmentId":571606,"departmentName":"testpyautotest","status":1,"level":0}],"count":1},"resMessage":"success","resCode":0}

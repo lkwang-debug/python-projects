@@ -1,0 +1,1 @@
+{"result":{"id":555765,"name":"test自动化企业","parentId":0,"children":[{"id":571606,"name":"testpyautotest","parentId":555765,"children":null}]},"resMessage":"success","resCode":0}

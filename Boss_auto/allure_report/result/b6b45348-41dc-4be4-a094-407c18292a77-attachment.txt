@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 修改会议室本地轮巡的数据是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 修改会议室本地轮巡的数据**********
+INFO     root:test_api_all.py:204 请求方法PUT，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer 00ec2d0a-25ca-48ba-b65d-caf96b538cfa'},
+请求接口https://interface.haoshitong.com/security/meeting/data/652
+INFO     root:test_api_all.py:205 请求参数:
+{"type":0,"roomId":"317823","jsonValue":"{\"ID\":1,\"Name\":\"py修改本地轮巡\",\"Interval\":15000,\"Screen\":0,\"Window\":0,\"Status\":2,\"UserList\":[{\"UserID\":10003,\"NickName\":\"fs01\"},{\"UserID\":1610612935,\"NickName\":\"x00\"}]}"},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): interface.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://interface.haoshitong.com:443 "PUT /security/meeting/data/652 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"resCode":1,"resMessage":"success","result":null}

@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 注册海外手机号，注册成功是否自动化： YES

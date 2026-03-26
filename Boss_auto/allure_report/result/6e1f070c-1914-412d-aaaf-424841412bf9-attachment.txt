@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 验证重置密码的验证码是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 验证重置密码的验证码**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{},请求接口https://bss-api.haoshitong.com/open/verification/e284907f9b154f7f927f4bdaca460580?code=提取${code20}参数失败,失败原因：invalid syntax (<string>, line 1)
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /open/verification/e284907f9b154f7f927f4bdaca460580?code=%E6%8F%90%E5%8F%96$%7Bcode20%7D%E5%8F%82%E6%95%B0%E5%A4%B1%E8%B4%A5,%E5%A4%B1%E8%B4%A5%E5%8E%9F%E5%9B%A0%EF%BC%9Ainvalid%20syntax%20(%3Cstring%3E,%20line%201) HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"resCode":19001,"resMessage":"Verification code does not exist or has expired"}

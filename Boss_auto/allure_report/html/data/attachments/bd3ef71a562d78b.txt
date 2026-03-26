@@ -1,0 +1,8 @@
+INFO     root:test_api_all.py:83 验证坐标点，发送短信验证码是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 验证坐标点，发送短信验证码**********
+INFO     root:test_api_all.py:204 请求方法POST，
+请求头{'content-type': 'application/json'},
+请求接口https://bss-api.haoshitong.com/open/image/verification
+INFO     root:test_api_all.py:205 请求参数:
+{"id":"提取${ID1}参数失败,失败原因："result"","data":"提取${data1}参数失败,失败原因：invalid syntax (<string>, line 1)","send": true,"locale":""},
+请求文件:None

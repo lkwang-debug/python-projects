@@ -1,0 +1,8 @@
+INFO     root:test_api_all.py:83 登录dal服务器，从log获取验证坐标点接口所需的data是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 登录dal服务器，从log获取验证坐标点接口所需的data**********
+INFO     root:test_api_all.py:180 ssh连接 {'ip':'139.9.71.142',
+'port':2201,
+'username':'fsmeeting',
+'password':'fsmeeting123',
+'cmd':["tac /fsmeeting/logs/dal.log |grep -E 'id .*? input data should be .*?'"],
+'pattern':['input data should be (.*)']}......

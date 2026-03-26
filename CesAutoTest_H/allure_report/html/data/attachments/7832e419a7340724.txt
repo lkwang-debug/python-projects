@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 修改用户，不输入其他参数，可以成功修改是否自动化： NO

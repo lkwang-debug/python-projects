@@ -1,0 +1,14 @@
+INFO     root:test_api_all.py:83 注销海外手机号用户是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 注销海外手机号用户**********
+INFO     root:test_api_all.py:204 请求方法DELETE，
+请求头{'content-type': 'application/json', 'Authorization': "bearer 提取${access_token4}参数失败,失败原因：'access_token'"},
+请求接口https://bss-api.haoshitong.com/api/v1/customer
+INFO     root:test_api_all.py:205 请求参数:
+None,
+请求文件:None
+INFO     root:test_api_all.py:225 请求方法 DELETE，
+请求头 {'content-type': 'application/json', 'Authorization': "bearer 提取${access_token4}参数失败,失败原因：'access_token'"},
+请求接口 https://bss-api.haoshitong.com/api/v1/customer
+INFO     root:test_api_all.py:226 请求参数 None,
+请求文件 None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443

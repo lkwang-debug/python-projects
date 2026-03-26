@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 状态为空，修改失败是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 状态为空，修改失败**********
+INFO     root:test_api_all.py:204 请求方法PUT，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer c9f93f86-721b-40ab-a36b-04b6fdc19cb0'},
+请求接口https://bss-api.haoshitong.com/api/customer/users/7521587
+INFO     root:test_api_all.py:205 请求参数:
+{"areaCode":"+86","departmentId":"571606","type":1,"userName":"13851033866","password":"123456","displayName":"修改状态为空","userLevel":0,"status":""},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "PUT /api/customer/users/7521587 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"resCode":10000,"resMessage":"status must not be null"}

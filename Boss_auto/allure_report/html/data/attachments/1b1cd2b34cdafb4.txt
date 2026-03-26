@@ -1,0 +1,10 @@
+INFO     root:test_api_all.py:83 查询可用的会议服务是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 查询可用的会议服务**********
+INFO     root:test_api_all.py:216 请求方法GET，请求头{'content-type': 'application/x-www-form-urlencoded', 'Authorization': 'bearer 1722e926-3454-45d1-8257-0d4060bd6632'},请求接口https://bss-api.haoshitong.com/api/v1/product/meetings
+INFO     root:test_api_all.py:217 请求参数:
+{},
+请求文件None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "GET /api/v1/product/meetings HTTP/1.1" 200 None
+INFO     root:test_api_all.py:220 返回:
+ {"result":[{"id":0,"serviceId":151,"name":"超清产品1080P","layout":"W1,W2,WVT,WVP,WVA,WV1,WV2,WV3,WV4,WV6,WV9,WV12,WV16,WFA,WFS,W501,W501,WC6,W502,WC8,WC10,WC12,WS13,WC14,WS17,WS21,WS25,WVF1,WVF2,W3,WDVLR,WDVUD,WDVUD,WDC6,WDC8,WDC10,WDC12,WDC14,WDFA,WDFS,WC6EX,WS13EX,WVTA,WVBT,WDVTA,WDVBT","scope":"company"}],"resMessage":"success","resCode":0}

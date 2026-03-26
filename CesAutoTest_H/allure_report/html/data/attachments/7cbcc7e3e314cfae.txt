@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:83 授予用户会议室权限是否自动化： NO

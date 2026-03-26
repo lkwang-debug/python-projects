@@ -1,0 +1,5 @@
+INFO     root:test_api_all.py:284 修改绑定邮箱是否自动化： YES
+INFO     root:test_api_all.py:287 连接ssh 124.71.84.235 host 127.0.0.1, 执行sql语句: 
+  UPDATE t_user_binding_info SET bindingValue='testbossauto0001@hst.com' where userId=2843779 and type=2;......
+ERROR    sshtunnel.SSHTunnelForwarder:sshtunnel.py:1223 Could not connect to gateway 124.71.84.235:2201 : Unable to connect to 124.71.84.235: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
+INFO     root:test_api_all.py:291 sql执行结果：Error:FMSQL.db_connect() missing 1 required positional argument: 'server'

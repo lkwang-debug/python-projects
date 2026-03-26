@@ -1,0 +1,1 @@
+INFO     root:test_api_all.py:284 2是否自动化： NO

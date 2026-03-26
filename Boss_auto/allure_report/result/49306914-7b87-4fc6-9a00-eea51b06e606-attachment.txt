@@ -1,0 +1,8 @@
+INFO     root:test_api_all.py:83 修改邮箱，修改成功是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 修改邮箱，修改成功**********
+INFO     root:test_api_all.py:204 请求方法PATCH，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer 15e1227e-95a2-414a-88ad-a7a44bf5a76f'},
+请求接口https://bss-api.haoshitong.com/api/v1/users/profile/email
+INFO     root:test_api_all.py:205 请求参数:
+{"value": "提取${ID}参数失败,失败原因："result""},
+请求文件:None

@@ -1,0 +1,11 @@
+INFO     root:test_api_all.py:83 部门名称超过64位，修改失败是否自动化： YES
+INFO     root:test_api_all.py:171 ********正在执行 部门名称超过64位，修改失败**********
+INFO     root:test_api_all.py:204 请求方法PUT，
+请求头{'content-type': 'application/json', 'Authorization': 'bearer 333ae634-e3c5-475a-a455-4c1a9348c115'},
+请求接口https://bss-api.haoshitong.com/api/customer/departments/571605
+INFO     root:test_api_all.py:205 请求参数:
+{"name":"修改部门名称test1234567890test1234567890test1234567890test1234567890test1234567890","parentId":"554497"},
+请求文件:None
+DEBUG    urllib3.connectionpool:connectionpool.py:1003 Starting new HTTPS connection (1): bss-api.haoshitong.com:443
+DEBUG    urllib3.connectionpool:connectionpool.py:456 https://bss-api.haoshitong.com:443 "PUT /api/customer/departments/571605 HTTP/1.1" 200 None
+INFO     root:test_api_all.py:210 返回{"resCode":10000,"resMessage":"name 名称须在64字符内"}

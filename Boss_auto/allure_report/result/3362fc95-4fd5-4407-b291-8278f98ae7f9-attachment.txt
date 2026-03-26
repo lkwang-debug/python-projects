@@ -1,0 +1,1 @@
+{"result":{"data":[{"id":7521587,"userName":"testemail001@hst.com","displayName":"test邮箱类型","mobile":null,"departmentId":571606,"departmentName":"testpyautotest","status":1,"level":0}],"count":1},"resMessage":"success","resCode":0}
