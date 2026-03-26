@@ -1,1 +1,0 @@
-INFO     root:test_api_all.py:83 查询历史日期，返回空是否自动化： NO

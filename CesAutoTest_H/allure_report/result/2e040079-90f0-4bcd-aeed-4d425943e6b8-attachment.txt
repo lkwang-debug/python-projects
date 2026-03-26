@@ -1,1 +1,0 @@
-{"code":"0000","message":"SUCCESS","result":{"apiServiceId":0,"companyId":53231,"depid":550509,"inviteCode":"652335483","maxusercount":100,"meetingTemplate":3,"meetingType":2,"proservicesid":56,"roomname":"Testinstant","roomtype":"0","scope":"company","userId":2594195,"users":[{"displayName":"hsttest02","userId":3128853,"userName":"hsttest02@hst.com"}],"verifymode":"1"}}

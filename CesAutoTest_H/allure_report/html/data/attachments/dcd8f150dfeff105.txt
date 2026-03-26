@@ -1,1 +1,0 @@
-INFO     root:test_api_all.py:83 获取录制任务列表是否自动化： NO

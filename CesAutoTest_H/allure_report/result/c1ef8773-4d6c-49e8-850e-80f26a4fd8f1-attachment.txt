@@ -1,1 +1,0 @@
-INFO     root:test_api_all.py:83 会议室验证模式不存在，创建失败是否自动化： NO

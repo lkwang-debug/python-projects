@@ -1,1 +1,0 @@
-INFO     root:test_api_all.py:83 会议名称超长，创建失败是否自动化： NO

@@ -1,1 +1,0 @@
-{"code":"0000","message":"SUCCESS","result":{"apiServiceId":0,"companyId":53231,"depid":550509,"inviteCode":"244427468","maxusercount":100,"meetingTemplate":3,"meetingType":2,"proservicesid":56,"roomname":"Testinstant邀请人为空","roomtype":"0","scope":"company","userId":2594195,"users":[],"verifymode":"1"}}

@@ -1,1 +1,0 @@
-INFO     root:test_api_all.py:83 创建固定会议室是否自动化： NO
